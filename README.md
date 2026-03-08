@@ -9,7 +9,7 @@ Full dataset:
 
 https://laoenggo.com/docs/thai_foundation_phase1.tar.gz
 
-SHA256: <e262a37ad5b4a58669d2c495fd6418b11cd2a0b3b4524ae2464a7cd807d15fc7>
+SHA256: e262a37ad5b4a58669d2c495fd6418b11cd2a0b3b4524ae2464a7cd807d15fc7
 
 (sample.wav included in repo for preview)
 
