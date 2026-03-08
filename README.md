@@ -22,7 +22,7 @@ SHA256: e262a37ad5b4a58669d2c495fd6418b11cd2a0b3b4524ae2464a7cd807d15fc7
 • Phase: 1 (phonetic coverage baseline)  
 • Recording style: calm, neutral, controlled  
 • Segmentation: sentence-level (one sentence per file)  
-• Total files: XXX  
+• Total files: 732  
 • Total duration: 89.5 minutes  
 
 This phase prioritizes phonetic balance, stability, and clean articulation over expressive variation.
