@@ -3,6 +3,16 @@
 This dataset is part of the LaoEngGo speech project and focuses on full Thai phonetic coverage with controlled delivery and consistent pacing.  
 It is designed for acoustic modeling, alignment workflows, CPS analysis, structured curriculum training, and general Thai TTS experimentation.
 
+## Dataset Download
+
+Full dataset:
+
+https://laoenggo.com/docs/thai_foundation_phase1.tar.gz
+
+SHA256: <e262a37ad5b4a58669d2c495fd6418b11cd2a0b3b4524ae2464a7cd807d15fc7>
+
+(sample.wav included in repo for preview)
+
 ---
 
 ## Dataset Overview
